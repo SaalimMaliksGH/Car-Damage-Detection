@@ -1,6 +1,6 @@
 # Vehicle Damage Detection
 
-This repository contains notebooks and code for a vehicle damage detection project using PyTorch. The project was developed as part of the Codebasics DL course and includes multiple model experiments (custom CNNs and transfer learning with EfficientNet and ResNet).
+This repository contains notebooks and code for a vehicle damage detection project using PyTorch. The project includes multiple model experiments (custom CNNs and transfer learning with EfficientNet and ResNet).
 
 ## Project structure
 
